@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hola, soy Jennifer 👋
 
-<!--
-**jenniferlopezardila2013-cloud/jenniferlopezardila2013-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estoy construyendo mi portafolio para mis prácticas de **agosto de 2027**, enfocado en lógica de programación, bases de datos, automatización de procesos e IA aplicada.
 
-Here are some ideas to get you started:
+## En qué estoy trabajando ahora
+* Git y GitHub (control de versiones y documentación)
+* JavaScript (lógica, POO y consumo de APIs)
+* SQL en MySQL, automatización con IA, RPA y BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mis repositorios
+* `logica-js`: ejercicios de lógica, estructuras de datos y consumo de APIs
+* `sistema-gestion-ips-mysql`: modelado ER y consultas SQL
+* `automatizaciones-n8n-ia`: flujos automatizados con IA
+* `bot-rpa-facturas` y `dashboard-metricas-sql-bi`: automatización de documentos y tableros de datos
